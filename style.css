@@ -1,0 +1,294 @@
+/* Estilos personalizados para Riko Pío */
+
+/* Fuentes y Estilos Generales */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Pacifico', cursive;
+    color: #00008B; /* Azul Oscuro */
+}
+
+.section-title {
+    font-size: 3em;
+    font-weight: bold;
+    color: #D32F2F; /* Rojo Oscuro */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Encabezado */
+.logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5em; 
+    color: #FFD700 !important; 
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5); 
+}
+
+/* Efecto de enlace en la barra de navegación */
+.navbar-nav .nav-link {
+    color: #fff !important;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #FFD700 !important; /* Amarillo al pasar el ratón */
+    transform: translateY(-2px);
+}
+
+/* Sección Hero (Banner principal) */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://via.placeholder.com/1500x500/D32F2F/FFFFFF?text=Riko+Pio+-+Sabor+Boliviano') no-repeat center center;
+    background-size: cover;
+    padding: 120px 20px;
+    min-height: 500px;
+}
+
+.hero h2 {
+    color: #FFFFFF;
+    font-size: 4em;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.8);
+    animation: fadeIn 2s ease-in-out;
+}
+
+.hero p {
+    color: #f0f0f0;
+    font-size: 1.5em;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.animated-text {
+    background: linear-gradient(90deg, #FF6F00, #FF9100, #FFA726);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Estilos de las tarjetas del menú */
+.product-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card-img-top {
+    border-bottom: 4px solid #FFD700;
+}
+
+.card-title {
+    color: #00008B;
+    font-weight: bold;
+}
+
+.card-text.price {
+    color: #D32F2F;
+    font-weight: bold;
+    font-size: 1.25em;
+}
+
+/* Estilo del botón de pedido */
+.btn-order {
+    background-color: #FFD700;
+    border-color: #FFD700;
+    color: #00008B;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    font-size: 1.25rem;
+    padding: 12px 24px;
+    border-radius: 50px;
+}
+
+.btn-order:hover {
+    background-color: #e6c200;
+    border-color: #e6c200;
+    transform: scale(1.05);
+}
+
+/* Estilos de la tabla de pedido */
+.order-card {
+    border: none;
+    border-radius: 10px;
+}
+
+#order-table thead th {
+    background-color: #e6e6e6;
+    color: #333;
+}
+
+#order-table tfoot td {
+    background-color: #d9d9d9;
+    color: #00008B;
+    font-size: 1.2em;
+}
+
+#total-price {
+    color: #D32F2F;
+    font-size: 1.5em;
+}
+
+#order-table th, #order-table td {
+    border: 1px solid #e0e0e0; 
+    padding: 12px;
+    text-align: left;
+}
+
+#order-table th {
+    background-color: #e6e6e6;
+    color: #333;
+    font-weight: bold;
+}
+
+#order-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9; 
+}
+
+#order-table tfoot td {
+    font-weight: bold;
+    background-color: #d9d9d9;
+    color: #00008B;
+    font-size: 1.2em;
+}
+
+#order-table tfoot #total-price {
+    text-align: right;
+    color: #D32F2F; 
+    font-size: 1.5em; 
+}
+
+.form-title {
+    font-size: 2em;
+    font-weight: bold;
+    color: #00008B;
+}
+
+.delivery-info input[type="text"],
+.delivery-info input[type="tel"],
+.delivery-info textarea {
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1.05em;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.delivery-info input[type="text"]:focus,
+.delivery-info input[type="tel"]:focus,
+.delivery-info textarea:focus {
+    border-color: #00008B;
+    box-shadow: 0 0 0 4px rgba(0, 0, 139, 0.2);
+    outline: none;
+}
+
+.delivery-info textarea {
+    resize: vertical;
+    min-height: 80px; 
+}
+
+#place-order-btn {
+    background-color: #28a745; 
+    color: white;
+    padding: 18px 25px; 
+    border: none;
+    border-radius: 8px; 
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    text-transform: uppercase; 
+    letter-spacing: 1px;
+    box-shadow: 0 4px 10px rgba(0, 128, 0, 0.2); 
+}
+
+#place-order-btn:hover {
+    background-color: #218838;
+    transform: translateY(-3px) scale(1.01);
+    box-shadow: 0 6px 15px rgba(0, 128, 0, 0.3);
+}
+
+/* Sección de Contacto */
+.contact-section {
+    background-color: #00008B; 
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+    margin-top: 60px; 
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.1); 
+}
+
+.contact-section h3 {
+    color: #FFD700;
+    font-size: 3em;
+    margin-bottom: 30px;
+}
+
+.contact-section p {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+.contact-section p strong {
+    color: #FFD700;
+}
+
+.contact-section a {
+    color: #FFD700;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.contact-section a:hover {
+    color: #fff;
+}
+
+/* Pie de página */
+footer {
+    background-color: #333;
+    color: #bbb;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 1em;
+}
+
+/* Media Queries para Responsividad */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 2.5em;
+    }
+    .hero h2 {
+        font-size: 3em;
+    }
+    .hero p {
+        font-size: 1.2em;
+    }
+}
+@media (max-width: 480px) {
+    .section-title {
+        font-size: 2em;
+    }
+    .hero h2 {
+        font-size: 2.2em;
+    }
+    .hero p {
+        font-size: 1em;
+    }
+}
